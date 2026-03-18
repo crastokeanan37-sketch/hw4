@@ -5,6 +5,9 @@
   <h3><%= entry["title"] %></h3>
   <h4><%= entry["occurred_on"] %></h4>
   <p><%= entry["description"] %></p>
+  <% if entry["image"].present? %>
+    <img src="<%= entry["image"] %>" alt="<%= entry["title"] %>" style="max-width: 400px;">
+  <% end %>
 <% end %>
 
 <p>

@@ -10,10 +10,11 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2022_03_09_020701) do
+ActiveRecord::Schema[8.1].define(version: 2026_03_17_225849) do
   create_table "entries", force: :cascade do |t|
     t.datetime "created_at", null: false
     t.text "description"
+    t.string "image"
     t.date "occurred_on"
     t.integer "place_id"
     t.string "title"
